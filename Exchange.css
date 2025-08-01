@@ -1,0 +1,235 @@
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to bottom right, #8fa0e6, #84e699);
+      color: #2d3436;
+    }
+
+    header {
+      background: linear-gradient(to right, #6c5ce7, #00cec9);
+      color: white;
+      padding: 15px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 26px;
+    }
+
+    header p {
+      margin: 5px 0 0;
+      font-size: 15px;
+    }
+
+    nav {
+      background: linear-gradient(to right, #2eb363, #6c5ce7);
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      padding: 12px 10px;
+      flex-wrap: wrap;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 15px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+      color: #fdcb6e;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 20px auto;
+      padding: 20px;
+      background-color: rgb(150, 212, 219);
+      border-radius: 14px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.05);
+    }
+
+    .hero-images {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      margin-bottom: 30px;
+    }
+
+    .hero-images img {
+      width: 100%;
+      border-radius: 12px;
+      height: 180px;
+      object-fit: cover;
+      transition: 0.3s ease;
+    }
+
+    .hero-images img:hover {
+      transform: scale(1.03);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+    }
+
+    .intro h2 {
+      color: #6c5ce7;
+    }
+
+    /* .hot-deals {
+      background: linear-gradient(135deg, #ffeaa7, #e137ed);
+      padding: 25px;
+      border-radius: 12px;
+      margin-bottom: 30px;
+    }
+
+    .hot-deals h2 {
+      color: #d35400;
+      margin-top: 0;
+    }
+
+    .hot-deals ul {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    .hot-deals li {
+      margin-bottom: 10px;
+      font-weight: bold;
+    }
+
+    .hot-deals li::before {
+      content: "🔥 ";
+      color: #e17055;
+    } */
+
+   .hot-deals {
+  padding: 30px;
+  background: linear-gradient(135deg, #e0f7fa, #fce4ec);
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+}
+
+.hot-deals h2 {
+  font-size: 32px;
+  margin-bottom: 25px;
+  color: #6a1b9a;
+  background: -webkit-linear-gradient(45deg, #ec407a, #42a5f5);
+  -webkit-background-clip : text;
+  -webkit-text-fill-color: transparent;
+}
+
+
+.deals-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+  margin-top: 10px;
+}
+
+.deal-card {
+  background-color: #ffffffcc;
+  border: 2px solid #f8bbd0;
+  border-radius: 16px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.deal-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.deal-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-bottom: 2px solid #f48fb1;
+}
+
+.deal-info {
+  padding: 16px;
+  background: #f3e5f5;
+}
+
+.deal-info h3 {
+  margin: 0 0 8px;
+  font-size: 20px;
+  color: #6a1b9a;
+}
+
+.deal-info p {
+  margin: 0;
+  color: #7c43bd;
+  font-weight: 500;
+}
+
+
+
+    .upload-form {
+      background: linear-gradient(to bottom, #74b9ff, #a29bfe);
+      padding: 25px;
+      border-radius: 14px;
+      color: white;
+    }
+
+    .upload-form h2 {
+      margin-top: 0;
+    }
+
+    .upload-form label {
+      display: block;
+      margin-top: 12px;
+      font-weight: bold;
+    }
+
+    .upload-form input[type="text"],
+    .upload-form input[type="number"],
+    .upload-form textarea,
+    .upload-form select {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: none;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+
+    .upload-form input[type="file"] {
+      margin-top: 10px;
+    }
+
+    .upload-form button {
+      margin-top: 20px;
+      padding: 12px 24px;
+      background: linear-gradient(to right, #61cf80, #6c5ce7);
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-weight: bold;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .upload-form button:hover {
+      background: linear-gradient(to right, #6c5ce7, #00cec9);
+    }
+
+    footer {
+      background: #2d3436;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  

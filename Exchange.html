@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Exchange Electronics</title>
+  <link rel="stylesheet" href="Exchange.css">
+</head>
+<body>
+
+  <header>
+    <h1>📱 Exchange Electronics</h1>
+    <p>Buy, Sell, or Exchange Your Gadgets with Confidence</p>
+  </header>
+
+  <nav>
+    <a href="SignIn.html">Sign In</a>
+    <a href="#">Search</a>
+    <a href="#upload">Upload Item</a>
+    <a href="#">Mobile Phones</a>
+    <a href="#">Other Electronics</a>
+    <a href="ContactUs.html">Help & Support</a>
+  </nav>
+
+  <div class="container">
+    <section class="hero-images">
+      <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+      <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?q=80&w=1471&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+      <img src="https://www.electronicsforyou.biz/wp-content/uploads/2019/12/Consumer-Electronics-Appliance-companies-696x334.jpg">
+    </section>
+
+    <section class="intro">
+      <h2>Welcome to Exchange Electronics!</h2>
+      <p>Looking to upgrade your device? Exchange Electronics is your trusted online destination to buy, sell, or trade gadgets like smartphones, laptops, tablets, and more. With secure listings, verified sellers, and incredible offers, we help you get the most value out of your electronics.</p>
+    </section>
+
+    <section class="hot-deals">
+      <h2>🔥 Hot Deals Just for You!</h2>
+      <div class="deals-container">
+      <div class="deal-card">
+      <img src="https://m.media-amazon.com/images/I/61G5JoU9tTL._AC_UY327_FMwebp_QL65_.jpg" alt="OnePlus Nord CE 3">
+      <div class="deal-info">
+        <h3>OnePlus Nord CE 3</h3>
+        <p>Just <strong>$199</strong> – Limited Offer!</p>
+      </div>
+      </div>
+
+    <div class="deal-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRP8X_U-_zpSt0LCblwKqrT0ewkVAX2uEBqw&s" alt="HP Pavilion Gaming Laptop">
+      <div class="deal-info">
+        <h3>HP Pavilion Gaming Laptop</h3>
+        <p><strong>$679</strong> with exchange bonus</p>
+      </div>
+    </div>
+
+    <div class="deal-card">
+      <img src="https://m.media-amazon.com/images/I/61SUj2aKoEL._AC_UY327_FMwebp_QL65_.jpg" alt="Apple AirPods Pro">
+      <div class="deal-info">
+        <h3>Apple AirPods Pro</h3>
+        <p><strong>$50 off</strong> for first-time users</p>
+      </div>
+    </div>
+
+    <div class="deal-card">
+      <img src="https://m.media-amazon.com/images/I/61VuVU94RnL._AC_UY327_FMwebp_QL65_.jpg" alt="Used iPhone 13">
+      <div class="deal-info">
+        <h3>Used iPhone 13</h3>
+        <p>Verified seller, excellent condition</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+    <section class="upload-form" id="upload">
+      <h2>📤 Upload Your Item</h2>
+      <form action="#" method="POST" enctype="multipart/form-data">
+        <label for="item-name">Item Name:</label>
+        <input type="text" id="item-name" name="item-name" required>
+
+        <label for="category">Category:</label>
+        <select id="category" name="category">
+          <option>Mobile Phone</option>
+          <option>Laptop</option>
+          <option>Tablet</option>
+          <option>Smartwatch</option>
+          <option>Other</option>
+        </select>
+
+        <label for="description">Description:</label>
+        <textarea id="description" name="description" rows="4" required></textarea>
+
+        <label for="price">Price ($):</label>
+        <input type="number" id="price" name="price" required>
+
+        <label for="image">Upload Image:</label>
+        <input type="file" id="image" name="image" accept="image/*" required>
+
+        <button type="submit">Submit Item</button>
+      </form>
+    </section>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Exchange Electronics. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
